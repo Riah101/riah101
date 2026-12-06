@@ -28,8 +28,7 @@ working with data, and developing software applications.
 - Data Science
 
 ### 🤝 Connect With Me
-- LinkedIn: Add your LinkedIn URL
-- Portfolio: Add your portfolio URL
+- LinkedIn: https://www.linkedin.com/in/maria-r-233035370?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 
 <!--
 **Riah101/riah101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
